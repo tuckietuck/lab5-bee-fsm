@@ -1,0 +1,125 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="cff681c"]
+albedo_color = Color(1, 0.40784314, 0.10980392, 1)
+
+[sub_resource type="SphereMesh" id="m9"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="cffbc27"]
+albedo_color = Color(1, 0.7372549, 0.15294118, 1)
+
+[sub_resource type="SphereMesh" id="m1"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="c402c39"]
+albedo_color = Color(0.2509804, 0.17254902, 0.22352941, 1)
+
+[sub_resource type="SphereMesh" id="m2"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="SphereMesh" id="m3"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="SphereMesh" id="m4"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="cffffff"]
+
+[sub_resource type="SphereMesh" id="m5"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="cccf6ff"]
+albedo_color = Color(0.8, 0.9647059, 1, 1)
+
+[sub_resource type="SphereMesh" id="m6"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="SphereMesh" id="m7"]
+radial_segments = 24
+rings = 12
+
+[sub_resource type="SphereMesh" id="m8"]
+radial_segments = 24
+rings = 12
+
+[node name="Model" type="Node3D" unique_id=40397239]
+
+[node name="Load" type="Node3D" parent="." unique_id=758344119]
+
+[node name="Nectar" type="MeshInstance3D" parent="Load" unique_id=121059289]
+transform = Transform3D(0.64, 0, 0, 0, 0.64, 0, 0, 0, 0.64, -0.65, -0.27, 0.25)
+material_override = SubResource("cff681c")
+mesh = SubResource("m9")
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=151666325]
+transform = Transform3D(1.45, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 0, 0, 0)
+material_override = SubResource("cffbc27")
+mesh = SubResource("m1")
+
+[node name="StripeBack" type="MeshInstance3D" parent="." unique_id=410993905]
+transform = Transform3D(0.28, 0, 0, 0, 0.89, 0, 0, 0, 0.89, -0.35, 0, 0)
+material_override = SubResource("c402c39")
+mesh = SubResource("m2")
+
+[node name="StripeFront" type="MeshInstance3D" parent="." unique_id=1631326980]
+transform = Transform3D(0.28, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, 0)
+material_override = SubResource("c402c39")
+mesh = SubResource("m3")
+
+[node name="Head" type="MeshInstance3D" parent="." unique_id=346522647]
+transform = Transform3D(0.78, 0, 0, 0, 0.78, 0, 0, 0, 0.78, 0.55, 0, 0)
+material_override = SubResource("c402c39")
+mesh = SubResource("m4")
+
+[node name="EyeLeft" type="MeshInstance3D" parent="." unique_id=865702202]
+transform = Transform3D(0.16, 0, 0, 0, 0.19, 0, 0, 0, 0.16, 0.76, 0.11, -0.26)
+material_override = SubResource("cffffff")
+mesh = SubResource("m5")
+
+[node name="WingLeft" type="MeshInstance3D" parent="." unique_id=1820346026]
+transform = Transform3D(0.65, 0, 0, 0, 0.24, 0, 0, 0, 0.84, -0.14, 0.44, -0.37)
+material_override = SubResource("cccf6ff")
+mesh = SubResource("m6")
+
+[node name="EyeRight" type="MeshInstance3D" parent="." unique_id=1627279542]
+transform = Transform3D(0.16, 0, 0, 0, 0.19, 0, 0, 0, 0.16, 0.76, 0.11, 0.26)
+material_override = SubResource("cffffff")
+mesh = SubResource("m7")
+
+[node name="WingRight" type="MeshInstance3D" parent="." unique_id=143217980]
+transform = Transform3D(0.65, 0, 0, 0, 0.24, 0, 0, 0, 0.84, -0.14, 0.44, 0.37)
+material_override = SubResource("cccf6ff")
+mesh = SubResource("m8")
+
+[node name="PupilLeft" type="MeshInstance3D" parent="."]
+position = Vector3(0.804, 0.118, -0.31)
+scale = Vector3(0.084, 0.108, 0.084)
+mesh = SubResource("m5")
+material_override = SubResource("c402c39")
+
+[node name="AntennaLeft" type="MeshInstance3D" parent="."]
+position = Vector3(0.63, 0.426, -0.31)
+rotation = Vector3(-0.7, 0, -0.3)
+scale = Vector3(0.048, 0.55, 0.048)
+mesh = SubResource("m5")
+material_override = SubResource("c402c39")
+[node name="PupilRight" type="MeshInstance3D" parent="."]
+position = Vector3(0.804, 0.118, 0.31)
+scale = Vector3(0.084, 0.108, 0.084)
+mesh = SubResource("m5")
+material_override = SubResource("c402c39")
+
+[node name="AntennaRight" type="MeshInstance3D" parent="."]
+position = Vector3(0.63, 0.426, 0.31)
+rotation = Vector3(0.7, 0, -0.3)
+scale = Vector3(0.048, 0.55, 0.048)
+mesh = SubResource("m5")
+material_override = SubResource("c402c39")
